@@ -1,0 +1,8 @@
+# Vercel ignore patterns
+.env.local
+.env*.local
+__tests__
+*.test.ts
+*.test.tsx
+jest.config.js
+jest.setup.js
